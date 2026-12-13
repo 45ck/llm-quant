@@ -209,6 +209,10 @@ Current policy supersedes old promotional status claims in historical mandates;
 it never weakens numerical risk controls. No new paid feed, live trade, recurring
 ingestion or private-data publication is authorized.
 
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=llm-quant), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
 ## License
 
 Code: [MIT](LICENSE). Dataset rights are separate. No upstream implementation
