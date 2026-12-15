@@ -218,6 +218,14 @@ Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_mediu
 Code: [MIT](LICENSE). Dataset rights are separate. No upstream implementation
 source was copied in this increment; dependencies retain their own licenses.
 
+## Research purpose
+
+This project separates two questions. **What explains the behaviour, and where does that explanation fail?** A reproducible finding, including a null result, has scientific value even without an immediate application.
+
+**Who benefits, and who can retain that value?** Follow the evidence across industries. Treat software as one possible tool. Demand for it can grow, shift to a service or disappear. The evidence can justify changing the business model or pursuing no opportunity.
+
+A forecast can expose a regime shift without improving decisions. Compare against a simple historical reference and preserve the research-only boundary.
+
 ## Emergent properties
 
 **Can regime mixing hide local forecast failures?** [DISC-001 · #6](https://github.com/45ck/llm-quant/issues/6) is an open research question. Compare pooled and stratified coverage under matched interval widths. Reserve entire time blocks.
