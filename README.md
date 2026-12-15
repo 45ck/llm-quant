@@ -217,3 +217,9 @@ Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_mediu
 
 Code: [MIT](LICENSE). Dataset rights are separate. No upstream implementation
 source was copied in this increment; dependencies retain their own licenses.
+
+## Emergent properties
+
+**Can regime mixing hide local forecast failures?** [DISC-001 · #6](https://github.com/45ck/llm-quant/issues/6) is an open research question. Compare pooled and stratified coverage under matched interval widths. Reserve entire time blocks.
+
+Flag unstable scenarios in offline risk reports. Preserve research-only use and all existing limits. See the [discovery protocol](emergence/README.md) and [evidence register](emergence/register.json).

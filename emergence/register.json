@@ -1,0 +1,17 @@
+[
+  {
+    "id": "DISC-001",
+    "issue": 6,
+    "question": "Can regime mixing hide local forecast failures?",
+    "test": "Compare pooled and stratified coverage under matched interval widths. Reserve entire time blocks.",
+    "decision": "Estimate scenario coverage",
+    "unit": "nonoverlapping time block",
+    "base": "historical empirical quantile",
+    "metric": "coverage error and interval width",
+    "stop": "New blocks show undercoverage or a wider range hides the error.",
+    "use": "Flag unstable scenarios in offline risk reports. Preserve research-only use and all existing limits.",
+    "grade": 0,
+    "status": "proposed",
+    "evidence": {}
+  }
+]
